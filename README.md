@@ -1,4 +1,5 @@
 # 🚀 Tiny GPT-2 Text Generation Project
+https://colab.research.google.com/drive/19xzyMMO9r1kAmQfLz2fWk18cX7yRogY1?hl=ko#scrollTo=9HAvAlNbRIhx
 
 PyTorch를 활용하여 문자(Character) 단위로 다음 토큰을 예측하는 **GPT-2 아키텍처 기반의 언어 모델**을 구현하고, Penn Treebank(PTB) 데이터셋을 활용해 학습시킨 프로젝트입니다.
 
